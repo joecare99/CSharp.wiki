@@ -4,47 +4,47 @@ inspired by [MS C# Walktroughs](https://docs.microsoft.com/de-de/dotnet/csharp/w
 ## [TestStatements](TestStatements/TestStatementsPrj)
 This is the **Main**-project, containing most of the examples.
 
-### [Anweisungen](TestStatements/Anweisungen)
+### [Anweisungen](TestStatements/TSTS_Anweisungen)
 Example for vaious system-statements.
 
-### [CS-Concepts](TestStatements/CS_Concepts)
+### [CS-Concepts](TestStatements/TSTS_CS-Concepts)
 Example for the CSharp-typesystem
 
-### [Classes and objects](TestStatements/ClassesAndObjects)
+### [Classes and objects](TestStatements/TSTS_ClassesAndObjects)
 Example for Interface & Class-members
 
-### [Collection/Generic](TestStatements/Collection/Generic)
+### [Collection/Generic](TestStatements/TSTS_Collection_Generic)
 Example for "Collection/Generic"-namespace
 - Comparer
 - Dictionary
 - SortedList
 - HashSet
 
-### [Constants](TestStatements/Constants)
+### [Constants](TestStatements/TSTS_Constants)
 Example for CSharp-constants vs. readonly properties
 
-### [DataTypes](TestStatements/DataTypes)
+### [DataTypes](TestStatements/TSTS_DataTypes)
 Example for CSharp-datatypes
 - Enum
 - String incl. formating
 - integrated Typed
 - Type Helpers  or  Type-extensions 
 
-### [Diagnostics](TestStatements/Diagnostics)
+### [Diagnostics](TestStatements/TSTS_Diagnostics)
 
-### [Helper](TestStatements/Helper)
+### [Helper](TestStatements/TSTS_Helper)
 
-### [Linq](TestStatements/Linq)
+### [Linq](TestStatements/TSTS_Linq)
 
-### [Properties](TestStatements/Properties)
+### [Properties](TestStatements/TSTS_Properties)
 
-### [Reflection](TestStatements/Reflection)
+### [Reflection](TestStatements/TSTS_Reflection)
 
-### [Runtime/Loader](TestStatements/Runtime/Loader)
+### [Runtime/Loader](TestStatements/TSTS_Runtime_Loader)
 
-### [System - namespace](TestStatements/SystemNS)
+### [System - namespace](TestStatements/TSTS_SystemNS)
 
-### [Threading/Tasks](TestStatements/Threading/Tasks)
+### [Threading/Tasks](TestStatements/TSTS_Threading_Tasks)
 
 ***
 ## [TestStatementTests](TestStatementTests)

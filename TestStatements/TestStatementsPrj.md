@@ -2,44 +2,44 @@
 This is the **Main**-project, containing most of the examples.
 inspired by [MS C# Walktroughs](https://docs.microsoft.com/de-de/dotnet/csharp/walkthroughs)
 
-## [Anweisungen](Anweisungen)
+## [Anweisungen](TSTS_Anweisungen)
 Example for vaious system-statements.
 
-## [CS-Concepts](CS_Concepts)
+## [CS-Concepts](TSTS_CS-Concepts)
 Example for the CSharp-typesystem
 
-## [Classes and objects](ClassesAndObjects)
+## [Classes and objects](TSTS_ClassesAndObjects)
 Example for Interface & Class-members
 
-## [Collection/Generic](Collection_Generic)
+## [Collection/Generic](TSTS_Collection_Generic)
 Example for "Collection/Generic"-namespace
 - Comparer
 - Dictionary
 - SortedList
 - HashSet
 
-## [Constants](Constants)
+## [Constants](TSTS_Constants)
 Example for CSharp-constants vs. readonly properties
 
-## [DataTypes](DataTypes)
+## [DataTypes](TSTS_DataTypes)
 Example for CSharp-datatypes
 - Enum
 - String incl. formating
 - integrated Typed
 - Type Helpers  or  Type-extensions 
 
-## [Diagnostics](Diagnostics)
+## [Diagnostics](TSTS_Diagnostics)
 
-## [Helper](Helper)
+## [Helper](TSTS_Helper)
 
-## [Linq](Linq)
+## [Linq](TSTS_Linq)
 
-## [Properties](Properties)
+## [Properties](TSTS_Properties)
 
-## [Reflection](Reflection)
+## [Reflection](TSTS_Reflection)
 
-## [Runtime/Loader](Runtime_Loader)
+## [Runtime/Loader](TSTS_Runtime_Loader)
 
-## [System - namespace](SystemNS)
+## [System - namespace](TSTS_SystemNS)
 
-## [Threading/Tasks](Threading_Tasks)
+## [Threading/Tasks](TSTS_Threading_Tasks)
