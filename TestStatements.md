@@ -1,7 +1,7 @@
 # TestStatements
 inspired by [MS C# Walktroughs](https://docs.microsoft.com/de-de/dotnet/csharp/walkthroughs)
 
-## [TestStatements](TestStatements)
+## [TestStatements](TestStatements/TestStatementsPrj)
 This is the **Main**-project, containing most of the examples.
 
 ### [Anweisungen](TestStatements/Anweisungen)
