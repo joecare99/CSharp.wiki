@@ -5,7 +5,7 @@ This Repository contains my public CSharp-Projects
 a collection of small programs & best practices
 see here the [[MVVM-Tutorial|CSharpBible-MVVM-Tutorial]]
 
-## [[TestStatements]]
+## [TestStatements](TestStatements)
 Inspired by [MS Walkthroughs]() some tests of C#-Statemets 
 categorized by there specific namespace.
 
