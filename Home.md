@@ -2,21 +2,32 @@
 This Repository contains my public CSharp-Projects
 
 ```mermaid
-flowchart TD;
-    A([Home])==>B(CSharpBible);
+flowchart TB;
    subgraph CSharpBible
-    B==>MVVM-Tutorial;
+    B(CSharpBible)==>MVVM-Tutorial;
     B-->Libraries;
+subgraph Calc
+    F(Calc)-->Calc64;
+    F-->Calc32;
+end
     B-->Calc;
     B-->Graphics;
+subgraph Games
+    E(Games)-->Sukoban;
+    E-->Tetris;
+    E-->Snake;
+    E-->Werner-Flaschbier;
+end
     B-->Games;
    end
-    A-->C(TestStatements);
-    A-->D(JC-AMS);
 subgraph JC-AMS
-    D==>Core;
+    D(JC-AMS)==>Core;
     D-->Core.Tests;
 end
+    A([Home])==>CSharpBible;
+    A-->JC-AMS;
+    A-->C(TestStatements);
+
 ```
 
 ## [[CSharpBible]]
