@@ -1,3 +1,4 @@
+[[Home]] --> CSharpBible
 # The CSharp-Bible
 is a collection of small C# programs showing basic skills and techniques.
 it falls into several parts:
