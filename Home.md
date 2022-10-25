@@ -11,5 +11,3 @@ categorized by there specific namespace.
 
 ## [[JC-AMS]]
 The Joe Care Automation and Management System
-
-
