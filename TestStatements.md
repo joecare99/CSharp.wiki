@@ -1,26 +1,26 @@
 # TestStatements
 inspired by [MS C# Walktroughs](https://docs.microsoft.com/de-de/dotnet/csharp/walkthroughs)
 
-## [TestStatements](TestStatements/TestStatementsPrj)
+## [TestStatements](TestStatementsPrj)
 This is the **Main**-project, containing most of the examples.
 
-### [Anweisungen](TestStatements/TSTS_Anweisungen)
+### [Anweisungen](TSTS_Anweisungen)
 Example for vaious system-statements.
 
-### [CS-Concepts](TestStatements/TSTS_CS-Concepts)
+### [CS-Concepts](TSTS_CS-Concepts)
 Example for the CSharp-typesystem
 
-### [Classes and objects](TestStatements/TSTS_ClassesAndObjects)
+### [Classes and objects](TSTS_ClassesAndObjects)
 Example for Interface & Class-members
 
-### [Collection/Generic](TestStatements/TSTS_Collection_Generic)
+### [Collection/Generic](TSTS_Collection_Generic)
 Example for "Collection/Generic"-namespace
 - Comparer
 - Dictionary
 - SortedList
 - HashSet
 
-### [Constants](TestStatements/TSTS_Constants)
+### [Constants](TSTS_Constants)
 Example for CSharp-constants vs. readonly properties
 
 ### [DataTypes](TestStatements/TSTS_DataTypes)
