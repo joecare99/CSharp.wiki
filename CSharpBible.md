@@ -5,6 +5,13 @@ it falls into several parts:
 
 ## [Library](CSharpBible-Library)
 a collection of (basic) libraries e.g: [MVVM_Base](CSharpBible-Library-MVVM_Base) & [Math2D](CSharpBible-Library-Math2D)
+### BaseLib
+### CommonDialogs
+### ConsoleLib
+### CSFreeVision
+### [MathLibary](CSharpBible-Library-Math2D)
+### [MVVM-BaseLib](CSharpBible-Library-MVVM_Base)
+### WFSystem.Data
 
 ## [Graphic](CSharpBible-Graphic)
 a collection of programs that have a visual attitude & effect
