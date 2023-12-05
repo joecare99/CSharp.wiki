@@ -29,10 +29,13 @@ Example for CSharp-datatypes
 - Type Helpers  or  Type-extensions 
 
 ## [Diagnostics](TSTS_Diagnostics)
+How to do/use Diagnostics
 
 ## [Helper](TSTS_Helper)
+How to write helper-methods & classes
 
 ## [Linq](TSTS_Linq)
+How to use Linq
 
 ## [Properties](TSTS_Properties)
 
