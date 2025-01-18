@@ -6,6 +6,7 @@ flowchart TB;
    subgraph CSharpBible
     B(CSharpBible)==>MVVM-Tutorial;
     B-->Libraries;
+    MVVM-Tutorial-->Libraries;
 subgraph Calc
     F(Calc)-->Calc64;
     F-->Calc32;
@@ -19,15 +20,28 @@ subgraph Games
     E-->Werner-Flaschbier;
 end
     B-->Games;
+    Games-->Libraries;
    end
 subgraph JC-AMS
     D(JC-AMS)==>Core;
     D-->Core.Tests;
 end
+subgraph Genealogy
+    G(Genealogy)==>GenFreeWin;
+    G==>WinAhnenNew;
+end
+subgraph Avalonia-Apps
+    H(Avalonia-Apps)-->AA05-CommandPropCalc;
+    H-->Avalonia-App01;
+    H-->Avalonia-App02;
+end
     A([Home])==>CSharpBible;
     A-->JC-AMS;
     A-->C(TestStatements);
-
+    A-->Avalonia-Apps;
+    A-->Genealogy;
+    Genealogy-->Libraries;
+    Avalonia-Apps-->Libraries;
 ```
 
 ## [[CSharpBible]]
