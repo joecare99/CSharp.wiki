@@ -1,2 +1,2 @@
-[[Home]]->[[Genealogy]]-WinAhnenNew
+[[Home]]-->[[Genealogy]]-->WinAhnenNew
 # WinAhnenNew
