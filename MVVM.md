@@ -3,6 +3,29 @@ the [[MVVM]] - Pattern is a technique to handle GUI-Application, in opposide to 
 The Application is divided into three main components.
 
 See [Wikipedia: MVVM-Pattern](https://wikipedia.org/wiki/Model_View_ViewModel)
+```mermaid
+flowchart LR;
+   subgraph View
+    A[View]==>B[Converter];
+    A==>C[Validator];
+    click A href "MVVM_View"
+    click B href "MVVM_Converter"
+    click C href "MVVM_Validator"
+   end
+subgraph ViewModel
+    D[ViewModel];
+    click D href "MVVM_ViewModel"
+end
+subgraph Model
+    E[Model];
+    click E href "MVVM_Model"
+end    
+A -- read/write properties --> D
+A -- read/execute commands --> D
+B -- read/write properties --> D
+D -- read/write data --> E
+A -- read/write properties --> E
+```
 ## The [Model](MVVM_Model)
 Here the real work of the application is done. data-handling, storing, aquiring, shifting, calculation ...
 
