@@ -24,10 +24,10 @@ e.G: [Calc32](CSharpBible-Calc-Calc32) & [Calc64](CSharpBible-Calc-Calc64)
 ## [MVVM-Tutorial](CSharpBible-MVVM-Tutorial)
 a collection of small programs showing various technics & best practices
 mostly inspired by [youtube](https://www.youtube.com/)-videos of [42 Entwickler](https://www.youtube.com/c/42Entwickler) & [Tim Corey](https://www.youtube.com/user/IAmTimCorey) but heavily polished ... and commented ... and tested
-### Basic MVVM-Practices
+### [Basic MVVM-Practices](CSharpBible-MVVM-Basics)
 e.G: Property-change-notification, RelayCommand, ValueConverters
-### Standard MVVM-Practices
+### [Standard MVVM-Practices](CSharpBible-MVVM-Standard)
 e.G: Input-validation, Community-Toolkit, Messaging
-### Avanved MVVM-Practices
+### [Avanved MVVM-Practices](CSharpBible-MVVM-Advanced)
 e.G: Dependency-Injection, Simple Games & Apps, Wizzards, Scoped-models 
 
