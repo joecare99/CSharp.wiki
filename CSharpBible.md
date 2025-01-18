@@ -25,7 +25,7 @@ e.G: [Calc32](CSharpBible-Calc-Calc32) & [Calc64](CSharpBible-Calc-Calc64)
 a collection of small programs showing various technics & best practices
 mostly inspired by [youtube](https://www.youtube.com/)-videos of [42 Entwickler](https://www.youtube.com/c/42Entwickler) & [Tim Corey](https://www.youtube.com/user/IAmTimCorey) but heavily polished ... and commented ... and tested
 ### Basic MVVM-Practices
-e.G: Properta-change-notification, RelayCommand, ValueConverters
+e.G: Property-change-notification, RelayCommand, ValueConverters
 ### Standard MVVM-Practices
 e.G: Input-validation, Community-Toolkit, Messaging
 ### Avanved MVVM-Practices
