@@ -1,0 +1,3 @@
+# The [Model](MVVM_model)
+This part of the application contains all non-visual classes, all the [Business-logic]() ...
+All classes of the [Model](MVVM_model) should be agnostic of the visual representation.
