@@ -35,8 +35,17 @@ a collection of small programs & best practices
 see here the [[MVVM-Tutorial|CSharpBible-MVVM-Tutorial]]
 
 ## [TestStatements](TestStatements)
-Inspired by [MS Walkthroughs]() some tests of C#-Statemets 
+Inspired by [MS Walkthroughs](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/) some tests of C#-Statemets 
 categorized by there specific namespace.
 
 ## [[JC-AMS]]
 The Joe Care Automation and Management System
+
+## [[GenFreeWin]] & [[WinAhnenNew]]
+Genealogical Programms
+[[GenFreeWin]] is a free portation of [Gen_PlusWin](https://wiki.genealogy.net/Gen_Plus) that is abandoned.<br/>
+[[WinAhnenNew]] is a free portation of [AhnenWin](https://wiki.genealogy.net/Ahnenwin) that is also abandoned by the Author.
+
+## [[Transpiler_pp]]
+
+## **new** [[Avalonian_Apps]] 
