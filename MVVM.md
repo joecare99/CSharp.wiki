@@ -6,8 +6,8 @@ See [Wikipedia: MVVM-Pattern](https://wikipedia.org/wiki/Model_View_ViewModel)
 ## The [Model](MVVM_Model)
 Here the real work of the application is done. data-handling, storing, aquiring, shifting, calculation ...
 
-See [Bussiness-logic](https://wikipedia.org/wiki/Business_logic)
-See also the [MVVM - Tutorial](CSharpBible MVVM Tutorial) in this repository
+See [Bussiness-logic](https://wikipedia.org/wiki/Business_logic)<br/>
+See also the [MVVM - Tutorial](CSharpBible-MVVM-Tutorial) in this repository
 ## The [ViewModel](MVVM_ViewModel)
 the classes of this part concentrate purely on the task to prepare the data for the GUI in a way that is agnostic of the GUI itself.
 Classes of the [ViewModel](MVVM_ViewModel) should only know if things in this and the [Model](MVVM_Model)-part.
