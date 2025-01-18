@@ -3,7 +3,7 @@ the [[MVVM]] - Pattern is a technique to handle GUI-Application, in opposide to 
 The Application is divided into three main components.
 
 See [Wikipedia: MVVM-Pattern](https://wikipedia.org/wiki/Model_View_ViewModel)
-## The [Model](MVVM Model)
+## The [[Model]]
 Here the real work of the application is done. data-handling, storing, aquiring, shifting, calculation ...
 ## The [[ViewModel]]
 the classes of this part concentrate purely on the task to prepare the data for the GUI in a way that is agnostic of the GUI itself.
