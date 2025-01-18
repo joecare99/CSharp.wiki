@@ -55,10 +55,10 @@ categorized by there specific namespace.
 ## [[JC-AMS]]
 The Joe Care Automation and Management System
 
-## [[GenFreeWin]] & [[WinAhnenNew]]
-Genealogical Programms
-[[GenFreeWin]] is a free portation of [Gen_PlusWin](https://wiki.genealogy.net/Gen_Plus) that is abandoned.<br/>
-[[WinAhnenNew]] is a free portation of [AhnenWin](https://wiki.genealogy.net/Ahnenwin) that is also abandoned by the Author.
+## [GenFreeWin](Genealogy-GenFreeWin) & [WinAhnenNew](Genealogy-WinAhnenNew)
+[Genealogical Programms](Genealogy)<br/>
+[GenFreeWin](Genealogy-GenFreeWin) is a free portation of [Gen_PlusWin](https://wiki.genealogy.net/Gen_Plus) that is abandoned.<br/>
+[WinAhnenNew](Genealogy-WinAhnenNew) is a free portation of [AhnenWin](https://wiki.genealogy.net/Ahnenwin) that is also abandoned by the Author.
 
 ## [[Transpiler_pp]]
 Apps & classes that supposed to convert from one programming language into another.
