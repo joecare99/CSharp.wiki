@@ -16,14 +16,14 @@ The [ICommand]() interface is used to signal a UserAction to the [ViewModel](MVV
 The [ViewModel](MVVM_ViewModel) exports ICommand-properties, so that the [View](MVVM_View) can bind to them. 
 ## Standard concepts
 
-###ValueConverter
-###Validation
-###Dialogs
-###Styles and Animation
+### [ValueConverter](MVVM-ValueConverter)
+### [Validation](MVVM-Validation)
+### [Dialogs]
+### [Styles] and [Animation]
 ## Advanced Concepts
-### Dependency-Injection
-### Messaging
-### CommunityToolkit.MVVM
-### Multi-Model
+### [Dependency-Injection]
+### [Messaging]
+### [CommunityToolkit.MVVM]
+### [Multi-Model]
 
 
