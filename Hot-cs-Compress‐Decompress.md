@@ -1,5 +1,5 @@
 # Compress & Decompress strings
-
+These Methods use [GZip](http://wikipedia.org/Gzip)Stream & [Base64](http://wikipedia.org/Base64) to Compress & Decompress string-data.
 ```C#
 private static string Compress(string input)
 {
