@@ -2,11 +2,14 @@
 This Repository contains my public CSharp-Projects
 
 ```mermaid
-flowchart TB;
+flowchart LR;
    subgraph CSharpBible
     B(CSharpBible)==>MVVM-Tutorial;
     B-->Libraries;
     MVVM-Tutorial-->Libraries;
+    click B href "CSharpBible"
+    click MVVM-Tutorial href "MVVM_Tutorial"
+    click Libraries href "CSharpBible-Libraries"
 subgraph Calc
     F(Calc)-->Calc64;
     F-->Calc32;
