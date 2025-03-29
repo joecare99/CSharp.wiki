@@ -7,8 +7,7 @@ public class SomeClass : IRecipient<SomeMsg>, IDisposable
     
     public UserInfoViewModel(IMessenger messenger)
     {
-        _messenger = messenger;
-        _messenger.Register(this);
+        (_messenger = messenger).Register(this);
     }
 
     public void Dispose()
