@@ -5,10 +5,8 @@ public class SomeClass : IRecipient<SomeMsg>, IDisposable
 {
     private IMessenger _messenger;
     
-    public UserInfoViewModel(IMessenger messenger)
-    {
-        (_messenger = messenger).Register(this);
-    }
+    public SomeClass (IMessenger messenger)
+      ==> (_messenger = messenger).Register(this);
 
     public void Dispose()
     {
