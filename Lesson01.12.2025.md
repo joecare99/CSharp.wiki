@@ -1,4 +1,3 @@
-```md
 # C# Microlearning: Handling Exception Filtering
 
 ## Introduction
