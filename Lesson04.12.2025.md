@@ -1,8 +1,3 @@
-Okay, here's a *.md file containing a lesson on asynchronous programming in C#, aimed at beginners.  I've prioritized explaining the core concepts with code examples:
-
-**CsharpAsync - Mastering Asynchronous Programming**
-
-```markdown
 # CSharpAsync - Mastering Asynchronous Programming
 
 **Overview:**

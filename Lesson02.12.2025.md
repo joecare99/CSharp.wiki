@@ -1,8 +1,3 @@
-Okay, here's an `.md` file covering a relatively manageable but useful topic in C#: **LINQ's `Where()` and `Sort()` methods.**  I've included explanation and examples to get you started. This focuses on the core concepts and making it understandable.
-
-**C# LINQ: `Where()` & `Sort()` Tutorial (Level Beginner)**
-
-```markdown
 # C# LINQ: `Where()` & `Sort()` – Core Features
 
 ## 1. Introduction
