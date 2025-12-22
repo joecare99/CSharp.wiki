@@ -55,6 +55,10 @@ end
 a collection of small programs & best practices
 see here the [[MVVM-Tutorial|CSharpBible-MVVM-Tutorial]]
 
+## C# Learning Contents
+
+See [[CSharp-Contents]] for an overview of all `CSharp*` learning pages and their topics.
+
 ## [TestStatements](TestStatements)
 Inspired by [MS Walkthroughs](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/) some tests of C#-Statemets 
 categorized by there specific namespace.
@@ -72,4 +76,4 @@ Apps & classes that supposed to convert from one programming language into anoth
 Among these: C#, Pascal, IEC-61131 ...
 
 ## **new** [[Avalonian_Apps]]
-Apps using the [AvaloniaUI-Framework](https://avaloniaui.net/) 
+Apps using the [AvaloniaUI-Framework](https://avaloniaui.net/)
