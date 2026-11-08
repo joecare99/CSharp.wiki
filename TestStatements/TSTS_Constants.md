@@ -9,8 +9,8 @@ Vergleich von `const` und `readonly` in C#.
 - Versionierungsfallen bei `const`
 
 ## Beispiele
-- API-Design: öffentliche `const` vermeiden, stattdessen `static readonly`
-- Unveränderliche Konfigurationen
+- API-Design: Ã¶ffentliche `const` vermeiden, stattdessen `static readonly`
+- UnverÃ¤nderliche Konfigurationen
 
-## Weiterführend
+## WeiterfÃ¼hrend
 - Siehe auch: [Properties](TSTS_Properties)

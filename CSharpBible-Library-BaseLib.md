@@ -5,13 +5,13 @@ Grundlegende Hilfsklassen und Utilities.
 ## Inhalte
 - Guard-/Validation-Helfer
 - Ergebnis-/Fehlertypen (Result/Option Muster)
-- Extensions für `string`, `Enumerable`, `DateTime`
+- Extensions fÃ¼r `string`, `Enumerable`, `DateTime`
 
 ## Nutzung
-- Eigenständige Bibliothek, ohne UI-Abhängigkeiten
+- EigenstÃ¤ndige Bibliothek, ohne UI-AbhÃ¤ngigkeiten
 
 ## Tests
-- Unit-Tests für öffentliche APIs
+- Unit-Tests fÃ¼r Ã¶ffentliche APIs
 
 ## Verwandt
 - [ConsoleLib](CSharpBible-Library-ConsoleLib)

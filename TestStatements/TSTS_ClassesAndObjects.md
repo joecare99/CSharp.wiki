@@ -4,7 +4,7 @@ Diese Seite demonstriert Klassen, Objekte und grundlegende OOP-Konzepte in C#.
 
 ## Inhalte
 - Klassen- und Objektinstanzen
-- Konstruktoren (überladen, verkettet)
+- Konstruktoren (Ã¼berladen, verkettet)
 - `this`, Objektinitialisierer
 - Vererbung, Abstraktion, `sealed`
 - Schnittstellen und Mehrfach-Implementierung
@@ -19,8 +19,8 @@ Diese Seite demonstriert Klassen, Objekte und grundlegende OOP-Konzepte in C#.
 - Erzeugung, Casting und Musterabgleich (pattern matching)
 
 ## Hinweise
-- Bevorzugen Sie Schnittstellen für lose Kopplung.
-- Nutzen Sie `record` für unveränderliche, wertbasierte Modelle.
+- Bevorzugen Sie Schnittstellen fÃ¼r lose Kopplung.
+- Nutzen Sie `record` fÃ¼r unverÃ¤nderliche, wertbasierte Modelle.
 
-## Weiterführend
+## WeiterfÃ¼hrend
 - Siehe auch: [Properties](TSTS_Properties), [CS-Concepts](TSTS_CS-Concepts)

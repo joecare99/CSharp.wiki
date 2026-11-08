@@ -3,4 +3,4 @@
 Seitenbasierte Navigation.
 
 - Frames/Regions
-- Navigation und Parameterübergabe
+- Navigation und ParameterÃ¼bergabe

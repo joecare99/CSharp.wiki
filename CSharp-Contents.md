@@ -40,6 +40,10 @@ Overview of all `CSharp*` pages in this wiki, grouped by topic and linking to th
 - [CSharp-Properties-Basics-Naming](CSharp-Properties-Basics-Naming)
 - [CSharp-Properties-Initialization](CSharp-Properties-Initialization)
 
+## Serialization
+
+- [CSharp-JSON-Serialization](CSharp-JSON-Serialization)
+
 ---
 
 Use this page as an entry point to the detailed C# learning material spread across the `C#` wiki files.

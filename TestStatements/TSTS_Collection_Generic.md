@@ -15,8 +15,8 @@ Beispiele zur `System.Collections` und `System.Collections.Generic` sowie LINQ-A
 - Set-Operationen: Vereinigung, Schnittmenge, Differenz
 
 ## Tipps
-- Für Schlüsseltypen in `Dictionary` stabile `GetHashCode`/`Equals` implementieren.
-- Für Performance: `TryGetValue` statt Indexer.
+- FÃ¼r SchlÃ¼sseltypen in `Dictionary` stabile `GetHashCode`/`Equals` implementieren.
+- FÃ¼r Performance: `TryGetValue` statt Indexer.
 
-## Weiterführend
+## WeiterfÃ¼hrend
 - Siehe auch: [Linq](TSTS_Linq), [Helper](../TSTS_Helper)

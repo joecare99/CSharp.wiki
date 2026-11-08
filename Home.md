@@ -39,6 +39,7 @@ subgraph Genealogy
 end
 subgraph Avalonia-Apps
     H(Avalonia-Apps)-->AA05-CommandPropCalc;
+    H-->AA06-ValueConverter2;
     H-->Avalonia-App01;
     H-->Avalonia-App02;
 end
@@ -58,6 +59,8 @@ see here the [[MVVM-Tutorial|CSharpBible-MVVM-Tutorial]]
 ## C# Learning Contents
 
 See [[CSharp-Contents]] for an overview of all `C#` learning pages and their topics.
+
+- **new** JSON Serialization with System.Text.Json: [[CSharp-JSON-Serialization]]
 
 ## [TestStatements](TestStatements)
 Inspired by [MS Walkthroughs](https://learn.microsoft.com/dotnet/csharp/tour-of-csharp/) some tests of C#-Statemets 

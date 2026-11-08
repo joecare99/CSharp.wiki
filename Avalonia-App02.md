@@ -1,6 +1,6 @@
 # Avalonia-App02
 
-Weiterführende App mit Navigation/Dialogs.
+WeiterfÃ¼hrende App mit Navigation/Dialogs.
 
 ## Inhalte
 - Navigationsservice
